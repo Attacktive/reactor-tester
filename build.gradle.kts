@@ -1,5 +1,5 @@
 plugins {
-	val kotlinGradlePluginVersion = "2.4.21"
+	val kotlinGradlePluginVersion = "2.5.0"
 
 	kotlin("jvm") version kotlinGradlePluginVersion
 	kotlin("plugin.spring") version kotlinGradlePluginVersion
